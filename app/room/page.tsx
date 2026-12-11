@@ -58,7 +58,7 @@ export default function RoomPage() {
 
   async function connect(match: Match) {
     if (!supabase || !me) return;
-    const { error: requestError } = await supabase.from("connections").insert({ requester_id: me.id, receiver_id: match.id, status: "pending" });
+    const { error: requestError } = await supabase.rpc("send_connection", { p_receiver_id: match.id });
     if (requestError) setError(requestError.message); else void load(true);
   }
   async function respond(connection: Connection, status: "accepted" | "rejected") {
