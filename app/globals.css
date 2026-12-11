@@ -61,6 +61,16 @@ button { cursor: pointer; }
 .feature-num { color: var(--subtle); font-size: 11px; letter-spacing: .1em; }
 .feature h3 { margin: 24px 0 8px; font-size: 15px; letter-spacing: -.02em; }
 .feature p { max-width: 230px; margin: 0; color: var(--muted); font-size: 13px; line-height: 1.5; }
+.qr-backdrop { position: fixed; z-index: 20; inset: 0; display: grid; place-items: center; padding: 20px; background: rgba(0,0,0,.72); backdrop-filter: blur(8px); }
+.qr-modal { position: relative; width: min(100%, 390px); padding: 28px; color: #11130d; border-radius: 16px; background: var(--ink); box-shadow: 0 24px 80px rgba(0,0,0,.45); }
+.qr-close { position: absolute; top: 12px; right: 16px; border: 0; color: #6e6d6b; background: transparent; font-size: 26px; line-height: 1; }
+.qr-modal h2 { margin: 20px 0 8px; font-size: 28px; letter-spacing: -.06em; line-height: 1; }
+.qr-modal p { margin: 0; color: #6e6d6b; font-size: 13px; line-height: 1.5; }
+.qr-modal .eyebrow { color: #4b6c24; }
+.qr-modal .eyebrow-dot { background: #6c9a35; box-shadow: none; }
+.qr-image { display: block; width: 220px; height: 220px; margin: 23px auto 17px; border-radius: 8px; }
+.qr-loading { display: grid; place-items: center; width: 220px; height: 220px; margin: 23px auto 17px; color: #6e6d6b; border: 1px solid #d8d4ca; border-radius: 8px; font-size: 12px; }
+.qr-url { padding-top: 13px; color: #6e6d6b; border-top: 1px solid #dedbd3; font-size: 11px; text-align: center; }
 
 .app-view { position: relative; z-index: 1; max-width: 1240px; margin: 0 auto; padding: 50px 28px 72px; }
 .app-header { display: flex; align-items: flex-end; justify-content: space-between; gap: 30px; padding-bottom: 26px; border-bottom: 1px solid var(--line); }
